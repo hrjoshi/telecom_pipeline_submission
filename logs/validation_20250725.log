@@ -1,0 +1,4 @@
+[bronze] validation for 20250725: FAIL
+    [ok] expect_table_columns_to_match_ordered_list(col=-)
+    [ok] expect_table_row_count_to_be_between(col=-)
+    [FAIL] expect_column_values_to_be_between(col=timestamp) unexpected=3 e.g.=[1753056000, 1753059600, 1753063200]

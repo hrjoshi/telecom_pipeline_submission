@@ -1,0 +1,4 @@
+tower_id,region,timestamp,signal_strength,data_volume_mb
+102,North,1753056000,-76.5,99.0
+103,South,1753059600,-78.1,128.4
+104,East,1753063200,-80.4,155.3

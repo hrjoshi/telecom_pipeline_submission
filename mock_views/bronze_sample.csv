@@ -1,0 +1,11 @@
+tower_id,region,timestamp,signal_strength,data_volume_mb,ingestion_ts,source_file
+102,North,1753228800,-76.5,99.0,2025-07-23,network_metrics_20250723.csv
+103,North,1753229700,-78.1,228.4,2025-07-23,network_metrics_20250723.csv
+102,Central,1753230600,-84.5,56.0,2025-07-23,network_metrics_20250723.csv
+104,South,1753231500,-82.4,55.3,2025-07-23,network_metrics_20250723.csv
+104,Central,1753232400,-84.5,139.8,2025-07-23,network_metrics_20250723.csv
+105,North,1753233300,-76.0,81.9,2025-07-23,network_metrics_20250723.csv
+107,East,1753234200,-88.1,93.1,2025-07-23,network_metrics_20250723.csv
+106,North,1753235100,-92.7,69.3,2025-07-23,network_metrics_20250723.csv
+106,Central,1753236000,-88.4,58.7,2025-07-23,network_metrics_20250723.csv
+108,Central,1753236900,-91.9,234.5,2025-07-23,network_metrics_20250723.csv

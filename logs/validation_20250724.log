@@ -1,0 +1,27 @@
+[bronze] validation for 20250724: PASS
+    [ok] expect_table_columns_to_match_ordered_list(col=-)
+    [ok] expect_table_row_count_to_be_between(col=-)
+    [ok] expect_column_values_to_be_between(col=timestamp)
+[silver] QUARANTINE for 20250724: rows_in=11 published=6 quarantined=5
+    breakdown={'null_key': 1, 'signal_out_of_range': 1, 'unknown_region': 1, 'volume_out_of_range': 2}
+    handling: rejected rows written to quarantine table with dq_reason; valid rows published to silver
+    reject: tower_id=None region=North signal=-79.0 volume=120.0 -> null_key
+    reject: tower_id=108 region=South signal=5.5 volume=90.0 -> signal_out_of_range
+    reject: tower_id=101 region=East signal=-72.0 volume=-40.0 -> volume_out_of_range
+    reject: tower_id=107 region=Atlantis signal=-81.0 volume=130.0 -> unknown_region
+    reject: tower_id=102 region=North signal=-77.0 volume=999999.0 -> volume_out_of_range
+[silver] validation for 20250724: PASS
+    [ok] expect_column_values_to_not_be_null(col=tower_id)
+    [ok] expect_column_values_to_not_be_null(col=timestamp)
+    [ok] expect_column_values_to_not_be_null(col=region)
+    [ok] expect_column_values_to_be_in_set(col=region)
+    [ok] expect_column_values_to_not_be_null(col=event_ts)
+    [ok] expect_column_values_to_be_between(col=signal_strength)
+    [ok] expect_column_values_to_be_between(col=data_volume_mb)
+[gold] validation for 20250724: PASS
+    [ok] expect_column_values_to_not_be_null(col=region)
+    [ok] expect_column_values_to_be_in_set(col=region)
+    [ok] expect_column_values_to_not_be_null(col=total_data_volume_mb)
+    [ok] expect_column_values_to_be_between(col=total_data_volume_mb)
+    [ok] expect_column_values_to_be_between(col=avg_signal_strength)
+[gold] reconciliation for 20250724: PASS (max diff=0.00)
